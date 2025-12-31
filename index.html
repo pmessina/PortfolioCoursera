@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="./js/script.js"></script>
+    <link rel="stylesheet" href="./css/styles.css">
+
+</head>
+
+<body class="site">
+<main class="container">
+  <header class="site-header">
+    <h1 class="site-title">My Portfolio</h1>
+    <nav id="nav-menu" class="primary-nav" aria-label="Primary navigation">
+      <ul id="hamburger" class="nav-list">
+        <li><a class="nav-link" href="#about-me">About</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="about-me" class="about section">
+    <h2 class="about-title">About Me</h2>
+    <p class="about-copy">I am an experienced IT professional specializing in Android, .NET, and fullstack development, with a strong educational background and a diverse professional history.</p>
+  </section>
+
+  <section id="projects" class="projects section">
+    <h2 class="project-title">Projects</h2>
+    <!-- Project filter controls (wire to js/filterProjects) -->
+    <div class="project-filters" aria-label="Project filters">
+      <button type="button" class="filter-btn all" data-category="all">All</button>
+      <button type="button" class="filter-btn" data-category="web">Web</button>
+      <button type="button" class="filter-btn" data-category="library">Library</button>
+    </div>
+
+    <article class="project project-card" data-category="web">
+      <figure class="project-image">
+        <img src="placeholder1.png" alt="Project 1 screenshot" class="project-thumb">
+        <figcaption class="project-caption">Project One — A responsive web app</figcaption>
+      </figure>
+      <h3 class="project-name">Project One</h3>
+      <p class="project-description">Placeholder description for Project One. Highlights: responsive layout, state management, and API integration.</p>
+    </article>
+
+    <article class="project project-card" data-category="library">
+      <figure class="project-image">
+        <img src="placeholder2.png" alt="Project 2 screenshot" class="project-thumb">
+        <figcaption class="project-caption">Project Two — A component library</figcaption>
+      </figure>
+      <h3 class="project-name">Project Two</h3>
+      <p class="project-description">Placeholder description for Project Two. Highlights: reusable components, theming, and documentation.</p>
+    </article>
+  </section>
+
+  <section id="skills" class="skills section">
+    <h2 class="skills-title">Skills</h2>
+    <ul class="skills-list">
+      <li class="skill-item">JavaScript (ES6+)</li>
+      <li class="skill-item">HTML5 &amp; Semantic Markup</li>
+      <li class="skill-item">CSS3, Flexbox, Grid</li>
+      <li class="skill-item">React</li>
+      <li class="skill-item">Node.js &amp; npm</li>
+      <li class="skill-item">Git &amp; Version Control</li>
+      <li class="skill-item">Testing (Jest)</li>
+      <li class="skill-item">Accessibility (WCAG)</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact section">
+    <h2 class="contact-title">Contact</h2>
+    <form id="contact-form" class="contact-form" action="#" method="post" novalidate>
+      <div class="form-group">
+        <label for="name" class="form-label">Name</label>
+        <input id="name" name="name" type="text" required class="form-input">
+      </div>
+      <div class="form-group">
+        <label for="email" class="form-label">Email</label>
+        <input id="email" name="email" type="email" required class="form-input">
+      </div>
+      <div class="form-group">
+        <label for="message" class="form-label">Message</label>
+        <textarea id="message" name="message" rows="6" required class="form-textarea"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+    </form>
+  </section>
+</main>
+
+</body>
+
+</html>
